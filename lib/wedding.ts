@@ -104,7 +104,7 @@ export const wedding: WeddingConfig = {
           dateLabel: "Friday, August 13",
           time: "6:00 PM",
           title: "Welcome Dinner",
-          venue: "Location TBD",
+          venue: "Renaissance Nusa Dua",
           icon: "/images/icon1.png",
         },
         {
